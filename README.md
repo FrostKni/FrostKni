@@ -1,0 +1,90 @@
+<div align="center">
+
+# Piyush Kawale
+
+### AI & Security Developer
+
+**M.Tech in Cybersecurity · Agentic AI · RAG · MCP · LLM Security**
+
+I build AI-assisted systems for research, automation, and cybersecurity—<br>with a focus on useful tools, evidence-backed output, and explicit security boundaries.
+
+[LinkedIn](https://www.linkedin.com/in/piyush-kawale) · [Email](mailto:professional.piyush.22@gmail.com)
+
+</div>
+
+## What I work on
+
+I develop and explore systems where LLMs retrieve relevant context, reason over structured information, and use tools to complete technical workflows. My work combines **agentic AI application development** with a **cybersecurity perspective**.
+
+- **Agentic AI:** multi-step tool use, multi-agent workflows, task orchestration, execution harnesses, and failure-state handling.
+- **LLM applications:** retrieval-augmented generation (RAG), embeddings, vector memory, structured tool calling, streaming, and provider integration.
+- **Model Context Protocol (MCP):** capability boundaries, MCP tools, and integration between AI agents and real applications.
+- **AI + security:** security workflow automation, evidence provenance, offensive/defensive simulations, adaptive deception, and reverse-engineering research.
+- **Engineering:** application security, authorization and session controls, container boundaries, and validation at trust boundaries.
+
+## Selected projects
+
+| Project | What it explores | Implementation |
+|:---|:---|:---|
+| **[Arbor](https://github.com/FrostKni/Arbon)** | An evidence-first research desk for document ingestion, tool-scoped retrieval, and citations linked to exact source locations. Distinguishes observed, located, and unconfirmed evidence. | Python · FastAPI · React · SQLite · PageIndex |
+| **[Purple Team GPT](https://github.com/FrostKni/purple-team-gpt)** | Coordinated offensive and defensive agents, human feedback, and retrieval-backed learning for cybersecurity simulation. | Python · React · FastAPI · RAG · Docker |
+| **[Adaptive Honeypot](https://github.com/FrostKni/Adaptive_Honeypot)** | AI-assisted deception and honeypot management using behavioral analysis, adaptive responses, and session evidence. | Python · React · LLMs · Docker · Monitoring |
+| **[RepoLens](https://github.com/FrostKni/Github_compare)** | Multi-agent GitHub repository analysis across architecture, semantics, code quality, and dependencies. | Python · LangGraph · RAG · Next.js · Qdrant |
+| **[Jarvis](https://github.com/FrostKni/Jarvis)** | An experimental AI assistant combining voice, persistent vector memory, tool execution, and agentic orchestration. | Python · ChromaDB · LLMs · FastAPI · React |
+| **[Data Analysis Toolbox](https://github.com/FrostKni/DATA_ANALYSIS_TOOLBOX)** | Desktop workflows for tabular data preparation, imputation, outlier detection, transformation, and visualization. | Java · JavaFX · Maven |
+
+## My LLM engineering perspective
+
+> **AI systems should expose their evidence, limitations, and authority—not hide them behind a confident answer.**
+
+My project work emphasizes boundaries between models and tools, observable retrieval, explicit error states, and validation of outputs before treating them as reliable. I am interested in applying the same rigor to agent harnesses, retrieval systems, and AI-assisted security workflows.
+
+### Open-source AI & security exploration
+
+I study and adapt open-source systems to deepen my practical understanding of agentic AI and cybersecurity. This includes **[ARTEX](https://github.com/BaaRai/ARTEX)** for agent-driven security workflows, **[Strix](https://github.com/usestrix/strix)** for AI-assisted application security testing, and **[REA](https://github.com/morluto/rea)** for MCP-enabled reverse engineering.
+
+Exploration and local adaptation are not claims of upstream authorship. Personal implementations and repositories originating outside my account are labeled separately wherever relevant.
+
+## Technical toolkit
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+**AI & LLM engineering**
+
+- Agentic workflows & tool calling
+- RAG & vector retrieval
+- MCP integrations
+- Agent execution harnesses
+- LLM provider integration
+- Evidence and evaluation design
+
+</td>
+<td valign="top" width="50%">
+
+**Development & security**
+
+- Python, TypeScript, Java
+- Go and Rust through local projects
+- FastAPI, React, Next.js
+- PostgreSQL, SQLite, Redis
+- Docker and Linux
+- VAPT workflows and application security
+
+</td>
+</tr>
+</table>
+
+## Collaboration
+
+I am interested in **AI security**, **agentic systems**, **RAG applications**, **MCP tooling**, **responsible security research**, and **developer-focused security products**.
+
+Open to technical discussions, meaningful collaborations, and relevant opportunities.
+
+- LinkedIn: [linkedin.com/in/piyush-kawale](https://www.linkedin.com/in/piyush-kawale)
+- Email: [professional.piyush.22@gmail.com](mailto:professional.piyush.22@gmail.com)
+
+---
+
+*Security research should be performed only on systems you own or have explicit authorization to assess.*
