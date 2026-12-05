@@ -21,8 +21,11 @@ I develop and explore systems where LLMs retrieve relevant context, reason over 
 - **Model Context Protocol (MCP):** capability boundaries, MCP tools, and integration between AI agents and real applications.
 - **AI + security:** security workflow automation, evidence provenance, offensive/defensive simulations, adaptive deception, and reverse-engineering research.
 - **AI-assisted VAPT:** exploring agents for assessment planning, tool orchestration, evidence collection, and human-verified findings.
-- **Website security learning:** developing beginner-level VAPT skills using Nmap, dirsearch, SQL injection concepts, and the OWASP Top 10.
+- **Website security learning:** developing beginner-level web VAPT skills through reconnaissance, content discovery, traffic inspection, vulnerability validation, and structured reporting.
+- **Kali VAPT toolkit:** hands-on use of Nmap, Nuclei, Nikto, Burp Suite, OWASP ZAP, dirsearch, Gobuster, ffuf, SQLMap, Metasploit, Wireshark, Hydra, John the Ripper, and SearchSploit in authorized environments.
 - **Threat frameworks:** learning MITRE ATT&CK for adversary tactics and MITRE ATLAS for threats involving AI systems.
+- **Digital forensics basics:** introductory evidence preservation, metadata inspection, and memory analysis using Autopsy, ExifTool, and Volatility.
+- **Reverse engineering basics:** static disassembly, strings and application inspection, JavaScript/APK structure, Ghidra, and REA-assisted evidence workflows.
 - **Engineering:** application security, authorization and session controls, container boundaries, and validation at trust boundaries.
 
 ## Selected projects
@@ -73,10 +76,13 @@ Exploration and local adaptation are not claims of upstream authorship. Personal
 - FastAPI, React, Next.js
 - PostgreSQL, SQLite, Redis
 - Docker and Linux
-- Nmap and dirsearch fundamentals
-- OWASP Top 10 and SQL injection concepts
+- Kali Linux VAPT toolchain: Nmap, Nuclei, Nikto, Burp Suite, OWASP ZAP, Gobuster, ffuf
+- Web assessment basics: dirsearch, SQLMap, SQL injection concepts, OWASP Top 10
+- Additional exposure: Metasploit, Wireshark, Hydra, John the Ripper, SearchSploit
 - MITRE ATT&CK and MITRE ATLAS
-- AI-assisted VAPT workflows
+- AI-assisted VAPT workflows and manual verification
+- Forensics basics: Autopsy, ExifTool, Volatility
+- RE basics: Ghidra, strings, static disassembly, APK/JavaScript analysis
 - Application security fundamentals
 
 </td>
