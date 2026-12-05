@@ -20,6 +20,9 @@ I develop and explore systems where LLMs retrieve relevant context, reason over 
 - **LLM applications:** retrieval-augmented generation (RAG), embeddings, vector memory, structured tool calling, streaming, and provider integration.
 - **Model Context Protocol (MCP):** capability boundaries, MCP tools, and integration between AI agents and real applications.
 - **AI + security:** security workflow automation, evidence provenance, offensive/defensive simulations, adaptive deception, and reverse-engineering research.
+- **AI-assisted VAPT:** exploring agents for assessment planning, tool orchestration, evidence collection, and human-verified findings.
+- **Website security learning:** developing beginner-level VAPT skills using Nmap, dirsearch, SQL injection concepts, and the OWASP Top 10.
+- **Threat frameworks:** learning MITRE ATT&CK for adversary tactics and MITRE ATLAS for threats involving AI systems.
 - **Engineering:** application security, authorization and session controls, container boundaries, and validation at trust boundaries.
 
 ## Selected projects
@@ -70,7 +73,11 @@ Exploration and local adaptation are not claims of upstream authorship. Personal
 - FastAPI, React, Next.js
 - PostgreSQL, SQLite, Redis
 - Docker and Linux
-- VAPT workflows and application security
+- Nmap and dirsearch fundamentals
+- OWASP Top 10 and SQL injection concepts
+- MITRE ATT&CK and MITRE ATLAS
+- AI-assisted VAPT workflows
+- Application security fundamentals
 
 </td>
 </tr>
