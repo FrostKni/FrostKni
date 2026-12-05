@@ -98,6 +98,16 @@ Open to technical discussions, meaningful collaborations, and relevant opportuni
 - LinkedIn: [linkedin.com/in/piyush-kawale](https://www.linkedin.com/in/piyush-kawale)
 - Email: [professional.piyush.22@gmail.com](mailto:professional.piyush.22@gmail.com)
 
+## Credentials
+
+- M.Tech in Cybersecurity, **Defence Institute of Advanced Technology (DIAT), Pune** — completed **May 2026, CGPA 8.12**.
+- **Certified Red Team Analyst (CRTA)** — **CyberWarFare Labs**.
+- AI-assisted vulnerability research and authorized VAPT workflow automation, including research experience associated with **O/o Advisor (Cyber), DRDO**.
+
+## Professional positioning
+
+Focused on **AI security development**, evidence-backed agent systems, RAG/MCP applications, and AI-assisted vulnerability-assessment engineering. Security research and local open-source adaptation are distinguished from personal original implementations.
+
 ---
 
 *Security research should be performed only on systems you own or have explicit authorization to assess.*
